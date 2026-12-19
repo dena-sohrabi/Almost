@@ -1,6 +1,6 @@
-<p align="center"><img src="Artwork/Countdown.svg" width="116" alt="Pink pixel hourglass"></p>
+<p align="center"><img src="Artwork/Almost.svg" width="116" alt="Pink pixel hourglass"></p>
 
-# Countdown
+# Almost
 
 A SwiftUI countdown for iPhone and iPad. It started with Iran’s Konkur exam. Each event gets a full page of rolling Allo numerals, its own color, and a time zone. Swipe between pages or open the list to see every event.
 
@@ -9,7 +9,7 @@ A SwiftUI countdown for iPhone and iPad. It started with Iran’s Konkur exam. E
 - Tap **+** to enter a date or search for one. Tap a title to edit it. Tap the hours to change colors.
 - Open the list, then the sliders, to switch between Persian and English. The first launch is in Persian. The numerals stay Latin in both languages.
 - The initial Konkur target is **1 Tir 1406 at 08:00 Tehran** (June 22, 2027). This is an editable planning date. Confirm the final schedule with the exam organizer.
-- Add Countdown through the iOS widget gallery. Long-press each widget and choose **Edit Widget** to assign its event. Medium and large widgets can also show the chosen event with two others. Tap a widget to open its countdown.
+- Add **Almost** through the iOS widget gallery. Long-press each widget and choose **Edit Widget** to assign its event. Medium and large widgets can also show the chosen event with two others. Tap a widget to open its countdown.
 - The app keeps at least one countdown. Add a second event before deleting the starter page.
 
 ## How date search works
@@ -22,7 +22,7 @@ Countdown data stays in a local Keychain item shared by the app and widget. User
 
 ## Build and test
 
-Open `KonkurCountdown.xcodeproj` in Xcode. Select the **KonkurCountdown** scheme and an iOS 17 or newer simulator. Run with ⌘R or test with ⌘U. The project was built with Xcode 27.1.
+Open `Almost.xcodeproj` in Xcode. Select the **Almost** scheme and an iOS 17 or newer simulator. Run with ⌘R or test with ⌘U. The project was built with Xcode 27.1.
 
 To run on a device, select your signing team for both targets, use unique bundle identifiers, and set the same Keychain Sharing group in both entitlements. Keep the widget identifier prefixed by the app identifier.
 

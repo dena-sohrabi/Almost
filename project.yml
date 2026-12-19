@@ -1,4 +1,4 @@
-name: KonkurCountdown
+name: Almost
 options:
   bundleIdPrefix: com.dena
   deploymentTarget:
@@ -9,25 +9,25 @@ settings:
     SWIFT_VERSION: "6.2"
     IPHONEOS_DEPLOYMENT_TARGET: "17.0"
     MARKETING_VERSION: "2.1"
-    CURRENT_PROJECT_VERSION: "3"
+    CURRENT_PROJECT_VERSION: "4"
     VERSIONING_SYSTEM: apple-generic
     CODE_SIGN_STYLE: Automatic
 targets:
-  KonkurCountdown:
+  Almost:
     type: application
     platform: iOS
     sources:
       - path: Sources/Shared
-      - path: Sources/KonkurCountdown
+      - path: Sources/Almost
     entitlements:
-      path: Sources/KonkurCountdown/Countdown.entitlements
+      path: Sources/Almost/Almost.entitlements
       properties:
         keychain-access-groups:
           - $(AppIdentifierPrefix)com.dena.KonkurCountdown.shared
     info:
-      path: Sources/KonkurCountdown/Info.plist
+      path: Sources/Almost/Info.plist
       properties:
-        CFBundleDisplayName: Countdown
+        CFBundleDisplayName: Almost
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         ITSAppUsesNonExemptEncryption: false
@@ -44,28 +44,28 @@ targets:
         UIAppFonts:
           - AlloVariable.ttf
     dependencies:
-      - target: KonkurCountdownWidget
+      - target: AlmostWidget
         embed: true
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.dena.KonkurCountdown
-        PRODUCT_NAME: KonkurCountdown
+        PRODUCT_NAME: Almost
         TARGETED_DEVICE_FAMILY: "1,2"
-  KonkurCountdownWidget:
+  AlmostWidget:
     type: app-extension
     platform: iOS
     sources:
       - path: Sources/Shared
-      - path: Sources/KonkurCountdownWidget
+      - path: Sources/AlmostWidget
     entitlements:
-      path: Sources/KonkurCountdownWidget/Countdown.entitlements
+      path: Sources/AlmostWidget/AlmostWidget.entitlements
       properties:
         keychain-access-groups:
           - $(AppIdentifierPrefix)com.dena.KonkurCountdown.shared
     info:
-      path: Sources/KonkurCountdownWidget/Info.plist
+      path: Sources/AlmostWidget/Info.plist
       properties:
-        CFBundleDisplayName: Countdown
+        CFBundleDisplayName: Almost
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UIAppFonts:
@@ -75,19 +75,19 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.dena.KonkurCountdown.Widget
-        PRODUCT_NAME: KonkurCountdownWidget
+        PRODUCT_NAME: AlmostWidget
         APPLICATION_EXTENSION_API_ONLY: YES
         SKIP_INSTALL: YES
-  KonkurCountdownTests:
+  AlmostTests:
     type: bundle.unit-test
     platform: iOS
     sources:
-      - path: Tests/KonkurCountdownTests
-      - path: Sources/KonkurCountdown/DeadlineSearch.swift
+      - path: Tests/AlmostTests
+      - path: Sources/Almost/DeadlineSearch.swift
       - path: Sources/Shared
     dependencies:
-      - target: KonkurCountdown
+      - target: Almost
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.dena.KonkurCountdownTests
+        PRODUCT_BUNDLE_IDENTIFIER: com.dena.AlmostTests
         GENERATE_INFOPLIST_FILE: YES

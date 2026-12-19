@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct KonkurCountdownApp: App {
+struct AlmostApp: App {
   var body: some Scene {
     WindowGroup {
       ContentView().preferredColorScheme(.light)

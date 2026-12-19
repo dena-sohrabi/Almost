@@ -75,15 +75,16 @@ struct CountdownProvider: AppIntentTimelineProvider {
   }
 }
 
-struct KonkurCountdownWidget: Widget {
+struct AlmostWidget: Widget {
   var body: some WidgetConfiguration {
+    // Keep the original kind so installed widgets still resolve after the rename.
     AppIntentConfiguration(kind: "KonkurCountdownWidget", intent: ChooseCountdown.self,
                            provider: CountdownProvider()) { entry in
       CountdownWidgetView(entry: entry)
         .widgetURL(URL(string: "countdowncanvas://event/" + entry.item.id))
         .containerBackground(.white, for: .widget)
     }
-    .configurationDisplayName("Countdown")
+    .configurationDisplayName("Almost")
     .description("Pick an event for each widget or show several together.")
     .supportedFamilies([.systemSmall, .systemMedium, .systemLarge,
                         .accessoryInline, .accessoryCircular, .accessoryRectangular])

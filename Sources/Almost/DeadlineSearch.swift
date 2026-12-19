@@ -16,7 +16,7 @@ enum DeadlineSearch {
 
   static func fetch(_ url: URL) async throws -> Data {
     var request = URLRequest(url: url, timeoutInterval: 15)
-    request.setValue("KonkurCountdown/2.1 (https://github.com/dena-sohrabi/KonkurCountdown)", forHTTPHeaderField: "User-Agent")
+    request.setValue("Almost/2.1 (https://github.com/dena-sohrabi/Almost)", forHTTPHeaderField: "User-Agent")
     let (data, response) = try await URLSession.shared.data(for: request)
     guard let http = response as? HTTPURLResponse, http.statusCode == 200,
       http.url?.host == url.host, data.count < 2_000_000 else { throw URLError(.badServerResponse) }

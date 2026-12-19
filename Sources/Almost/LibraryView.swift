@@ -137,8 +137,8 @@ private struct WidgetGallery: View {
     .alert(l("Add a widget","افزودن ویجت"), isPresented: $instructions) {
       Button(l("Done","باشه")) {}
     } message: {
-      Text(l("Touch and hold the Home Screen, then choose Edit → Add Widget → Countdown. Hold the widget and choose Edit Widget to pick an event. Repeat for more widgets. Use the list option on medium or large widgets to show up to three events.",
-             "روی صفحهٔ اصلی نگه دار و از Edit و Add Widget، گزینهٔ Countdown را پیدا کن. روی ویجت نگه دار و با Edit Widget شمارش را انتخاب کن. برای هر ویجت تکرار کن. در اندازهٔ متوسط و بزرگ، گزینهٔ فهرست تا سه شمارش را نشان می‌دهد."))
+      Text(l("Touch and hold the Home Screen, then choose Edit → Add Widget → Almost. Hold the widget and choose Edit Widget to pick an event. Repeat for more widgets. Use the list option on medium or large widgets to show up to three events.",
+             "روی صفحهٔ اصلی نگه دار و از Edit و Add Widget، گزینهٔ Almost را پیدا کن. روی ویجت نگه دار و با Edit Widget شمارش را انتخاب کن. برای هر ویجت تکرار کن. در اندازهٔ متوسط و بزرگ، گزینهٔ فهرست تا سه شمارش را نشان می‌دهد."))
     }
   }
 
