@@ -1,8 +1,10 @@
-<p align="center"><img src="Artwork/Almost.svg" width="116" alt="Pink pixel hourglass"></p>
-
 # Almost
 
-A SwiftUI countdown for iPhone and iPad. It started with Iran’s Konkur exam. Each event gets a full page of rolling Allo numerals, its own color, and a time zone. Swipe between pages or open the list to see every event.
+A countdown for iPhone and iPad with rolling Allo numerals, English and Persian labels, and a color for each event.
+
+[![Almost demo showing a minute rolling over, swiping between dates, changing colors, looking up a YC deadline, and previewing widgets in SwiftUI](Artwork/Almost.gif)](https://github.com/dena-sohrabi/Almost/raw/refs/heads/main/Artwork/Almost.mp4)
+
+[Download the 21-second demo (MP4)](https://github.com/dena-sohrabi/Almost/raw/refs/heads/main/Artwork/Almost.mp4) · This preview uses SwiftUI views, sample events, and edited transitions.
 
 ## Use it
 
